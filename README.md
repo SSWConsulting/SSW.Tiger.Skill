@@ -82,6 +82,10 @@ Ask Claude Code for the change you want, for example "make the tone softer" or "
 - `.claude/agents/*.md` - what each analyst looks for, and its tone
 - `templates/dashboard.html` - look and layout
 
+## License
+
+[MIT](LICENSE). The license doesn't cover the SSW name or logos.
+
 ---
 
 Built by [SSW](https://www.ssw.com.au). Find out more at [sswtiger.com](https://sswtiger.com).
