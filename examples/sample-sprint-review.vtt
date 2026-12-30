@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:04.000 --> 00:00:18.000
+<v Priya Sharma>Morning everyone. Let's start the sprint 12 review. The sprint goal was getting the new checkout into staging, and we have thirty minutes booked.</v>
+
+00:00:19.500 --> 00:00:35.500
+<v Bob Northwind>The checkout is in staging as of yesterday. Address lookup works, saved cards work. Guest checkout isn't finished, so I'd call the goal mostly met.</v>
+
+00:00:37.000 --> 00:00:43.000
+<v Priya Sharma>Mostly met, or not met? Guest checkout was in the goal.</v>
+
+00:00:44.500 --> 00:00:54.500
+<v Bob Northwind>Okay, not met. We closed 5 of 7 items, 21 points out of 29.</v>
+
+00:00:56.000 --> 00:01:01.000
+<v Priya Sharma>Thanks. Can you show us the checkout?</v>
+
+00:01:02.500 --> 00:01:24.500
+<v Bob Northwind>Sharing now. So I add an item, go to checkout, start typing the address. And the lookup fills it in. Now I pay with a saved card and, oh. That's an error.</v>
+
+00:01:26.000 --> 00:01:51.000
+<v Bob Northwind>Hang on, it worked this morning. Let me check the logs. It might be the payment key on staging. Give me a second.</v>
+
+00:01:52.500 --> 00:02:01.500
+<v Carlos Mendes>I think the staging key expires every two weeks. It happened last sprint too.</v>
+
+00:02:03.000 --> 00:02:33.000
+<v Bob Northwind>Let me just try restarting it. Sorry everyone. No, same thing. I'll try one more setting. Nope. Okay, I'll fix it after this and send a recording.</v>
+
+00:02:34.500 --> 00:02:46.500
+<v Dana Reed>Carlos is right about the key. I wrote that up two sprints ago. We could just rotate it automatically. It's maybe half a day of work.</v>
+
+00:02:48.000 --> 00:02:56.000
+<v Bob Northwind>Yeah, we should. Anyway, moving on. The other thing was the search page.</v>
+
+00:02:57.500 --> 00:03:23.500
+<v Carlos Mendes>Search is done. Results load in about 400 milliseconds, it was 2 seconds before. I also fixed the filter bug that customers reported. I still have to update the docs.</v>
+
+00:03:25.000 --> 00:03:33.000
+<v Priya Sharma>That's a great result, Carlos. Our support team will be very happy with that.</v>
+
+00:03:34.500 --> 00:03:45.500
+<v Priya Sharma>What about guest checkout, what's left? Fourth Coffee have asked me about it twice, they won't go live without it.</v>
+
+00:03:47.000 --> 00:04:07.000
+<v Bob Northwind>The form is done. The email confirmation isn't. I got pulled onto the hosting problem for two days, which wasn't in the sprint.</v>
+
+00:04:08.500 --> 00:04:15.500
+<v Priya Sharma>Right. That's the third sprint we've lost time to hosting.</v>
+
+00:04:17.000 --> 00:04:26.000
+<v Dana Reed>Can I say something on hosting? The server is at 90 percent disk most days.</v>
+
+00:04:27.500 --> 00:04:37.500
+<v Bob Northwind>It's fine, I clean it up when it gets full. Let's do the retro. What went well?</v>
+
+00:04:39.000 --> 00:04:50.000
+<v Carlos Mendes>Pairing on search went well. Dana found the slow query in about ten minutes, I had been looking for a day.</v>
+
+00:04:51.500 --> 00:05:00.500
+<v Priya Sharma>Good. What didn't go well? I'd say the unplanned work, and the demo.</v>
+
+00:05:02.000 --> 00:05:19.000
+<v Bob Northwind>I think I'm the only one who knows the hosting, so it always comes to me. And if I'm on leave, well, let's hope nothing breaks. Ha.</v>
+
+00:05:20.500 --> 00:05:26.500
+<v Priya Sharma>Ha. Yes, let's hope. Okay, planning.</v>
+
+00:05:28.000 --> 00:05:42.000
+<v Dana Reed>Before planning, sorry, I do want to finish the hosting point. If the disk fills up, checkout goes down too. I'd like to move us to managed hosting.</v>
+
+00:05:43.500 --> 00:05:53.500
+<v Priya Sharma>How long would that take? I have the go live on the 2nd of April and I can't move it.</v>
+
+00:05:55.000 --> 00:06:07.000
+<v Dana Reed>About a week for one person. We'd get that back in two sprints, based on what we lose now.</v>
+
+00:06:08.500 --> 00:06:21.500
+<v Bob Northwind>I'd rather finish guest checkout first. Changing the hosting right before a launch feels risky to me.</v>
+
+00:06:23.000 --> 00:06:32.000
+<v Dana Reed>Launching on a server that's 90 percent full is also risky.</v>
+
+00:06:33.500 --> 00:06:48.500
+<v Priya Sharma>Fair. Decision then. Guest checkout is first and it's the sprint goal. Dana, you do a one day spike on managed hosting, and we decide next week with real numbers.</v>
+
+00:06:50.000 --> 00:06:55.000
+<v Dana Reed>Happy with that. I'll have it by Wednesday.</v>
+
+00:06:56.500 --> 00:07:08.500
+<v Priya Sharma>Bob, guest checkout email confirmation. When can you finish?</v>
+
+00:07:10.000 --> 00:07:18.000
+<v Bob Northwind>Tuesday. And I'll send the checkout recording today.</v>
+
+00:07:19.500 --> 00:07:28.500
+<v Carlos Mendes>I'll do the search docs. And someone should rotate that payment key.</v>
+
+00:07:30.000 --> 00:07:37.000
+<v Priya Sharma>Yes, someone should pick that up. We've planned 24 points, are we comfortable with that?</v>
+
+00:07:38.500 --> 00:07:43.500
+<v Bob Northwind>We did 21 this time, but sure.</v>
+
+00:07:45.000 --> 00:07:54.000
+<v Priya Sharma>Okay, 24 it is. Thanks everyone, good work on search. Talk tomorrow.</v>

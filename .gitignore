@@ -1,0 +1,18 @@
+# Meeting data is confidential - never commit it
+[Pp]rojects/
+*.vtt
+!examples/*.vtt
+attendees.json
+
+# Environment and secrets
+.env
+.env.*
+
+# Local Claude settings
+.claude/settings.local.json
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
