@@ -28,8 +28,6 @@ Then use your own. You can drag the file into the terminal to paste its path:
 Process this transcript for project-alpha, meeting date 2026-03-19: /path/to/meeting.vtt
 ```
 
-A full run takes a while: the 8-minute sample took between 20 and 40 minutes in our tests.
-
 The dashboard is saved to `projects/{project}/{meeting-id}/dashboard/index.html`. Open it in your browser. You need to be online, because it loads its styling and fonts from public CDNs.
 
 ## What you get
